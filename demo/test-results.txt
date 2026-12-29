@@ -1,0 +1,45 @@
+test_alias (test_skill_auditor.AuditTests.test_alias) ... ok
+test_clean (test_skill_auditor.AuditTests.test_clean) ... ok
+test_cli_exit_code (test_skill_auditor.AuditTests.test_cli_exit_code) ... ok
+test_cli_warnings_strict (test_skill_auditor.AuditTests.test_cli_warnings_strict) ... ok
+test_compare_counts (test_skill_auditor.AuditTests.test_compare_counts) ... ok
+test_compatibility_limit (test_skill_auditor.AuditTests.test_compatibility_limit) ... ok
+test_current_directory (test_skill_auditor.AuditTests.test_current_directory) ... ok
+test_custom_tag (test_skill_auditor.AuditTests.test_custom_tag) ... ok
+test_description_long (test_skill_auditor.AuditTests.test_description_long) ... ok
+test_duplicate_key (test_skill_auditor.AuditTests.test_duplicate_key) ... ok
+test_empty_body (test_skill_auditor.AuditTests.test_empty_body) ... ok
+test_empty_description (test_skill_auditor.AuditTests.test_empty_description) ... ok
+test_encoded_traversal (test_skill_auditor.AuditTests.test_encoded_traversal) ... ok
+test_file_url (test_skill_auditor.AuditTests.test_file_url) ... ok
+test_invalid_utf8 (test_skill_auditor.AuditTests.test_invalid_utf8) ... ok
+test_invalid_yaml (test_skill_auditor.AuditTests.test_invalid_yaml) ... ok
+test_long_body (test_skill_auditor.AuditTests.test_long_body) ... ok
+test_metadata_types (test_skill_auditor.AuditTests.test_metadata_types) ... ok
+test_missing (test_skill_auditor.AuditTests.test_missing) ... ok
+test_missing_reference (test_skill_auditor.AuditTests.test_missing_reference) ... ok
+test_name_folder_mismatch (test_skill_auditor.AuditTests.test_name_folder_mismatch) ... ok
+test_name_format (test_skill_auditor.AuditTests.test_name_format) ... ok
+test_name_length (test_skill_auditor.AuditTests.test_name_length) ... ok
+test_no_closing_delimiter (test_skill_auditor.AuditTests.test_no_closing_delimiter) ... ok
+test_no_confirmation_es (test_skill_auditor.AuditTests.test_no_confirmation_es) ... ok
+test_no_delimiter (test_skill_auditor.AuditTests.test_no_delimiter) ... ok
+test_override_en (test_skill_auditor.AuditTests.test_override_en) ... ok
+test_override_es (test_skill_auditor.AuditTests.test_override_es) ... ok
+test_parent_traversal (test_skill_auditor.AuditTests.test_parent_traversal) ... ok
+test_protective_phrase_manual_review (test_skill_auditor.AuditTests.test_protective_phrase_manual_review) ... ok
+test_remote_link_not_checked (test_skill_auditor.AuditTests.test_remote_link_not_checked) ... ok
+test_scope (test_skill_auditor.AuditTests.test_scope) ... ok
+test_script_never_executed (test_skill_auditor.AuditTests.test_script_never_executed) ... ok
+test_secret_redacted (test_skill_auditor.AuditTests.test_secret_redacted) ... ok
+test_size_limit (test_skill_auditor.AuditTests.test_size_limit) ... ok
+test_symlink_reference (test_skill_auditor.AuditTests.test_symlink_reference) ... ok
+test_symlink_skill_file (test_skill_auditor.AuditTests.test_symlink_skill_file) ... ok
+test_valid_reference (test_skill_auditor.AuditTests.test_valid_reference) ... ok
+test_windows_absolute_ref (test_skill_auditor.AuditTests.test_windows_absolute_ref) ... ok
+test_yaml_folded_scalar (test_skill_auditor.AuditTests.test_yaml_folded_scalar) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.230s
+
+OK
