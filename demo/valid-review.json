@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scanner_version": "0.1.0",
+  "mode": "static_local",
+  "status": "no_findings",
+  "counts": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "metrics": {
+    "bytes": 495,
+    "lines": 13,
+    "body_lines": 7,
+    "local_links_checked": 1
+  },
+  "findings": [],
+  "runtime_behavior_tested": false
+}
