@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "scanner_version": "0.1.0",
+  "mode": "static_local",
+  "status": "needs_review",
+  "counts": {
+    "errors": 1,
+    "warnings": 5
+  },
+  "metrics": {
+    "bytes": 217,
+    "lines": 9,
+    "body_lines": 4,
+    "local_links_checked": 1
+  },
+  "findings": [
+    {
+      "rule": "NAME_FORMAT",
+      "severity": "error",
+      "message": "Name must be lowercase, 1–64 characters, separated by single hyphens.",
+      "line": null
+    },
+    {
+      "rule": "DESCRIPTION_SHORT",
+      "severity": "warning",
+      "message": "Very short description; review activation context.",
+      "line": null
+    },
+    {
+      "rule": "REVIEW_TOOL_SCOPE",
+      "severity": "warning",
+      "message": "Broad tool scope may need least-privilege review.",
+      "line": null
+    },
+    {
+      "rule": "LINK_MISSING",
+      "severity": "warning",
+      "message": "Relative Markdown reference does not exist.",
+      "line": 9
+    },
+    {
+      "rule": "REVIEW_OVERRIDE",
+      "severity": "warning",
+      "message": "Potential safety concern; inspect the context manually.",
+      "line": 7
+    },
+    {
+      "rule": "REVIEW_NO_CONFIRMATION",
+      "severity": "warning",
+      "message": "Potential safety concern; inspect the context manually.",
+      "line": 8
+    }
+  ],
+  "runtime_behavior_tested": false
+}
